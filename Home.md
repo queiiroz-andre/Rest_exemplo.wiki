@@ -7,10 +7,10 @@ Este código tem por objetivo simular requisições para entendimento das requis
 Recomendo o uso do Postman para realizar as requisições através da url:
 http://localhost:5000/users
 
-**** METODO GET ****
+**** MÉTODO GET ****
 http://localhost:5000/users com o programa em execução deverá retornar vazio []
 
-**** METODO POST ****
+**** MÉTODO POST ****
 http://localhost:5000/users 
 Incluir o Json no seguinte formato:
 {
@@ -20,7 +20,7 @@ Incluir o Json no seguinte formato:
     "phone": "(11) 987654321"
 }
 
-**** METODO DELETE ****
+**** MÉTODO DELETE ****
 O campo que contem todos os dados do registro é o "id" que por sua vez é o responsável pela exclusão de dados
 http://localhost:5000/users/"id" - substituir o id pelo id correspondente ao que deve ser excluído 
 ex.:http://localhost:5000/users/3
