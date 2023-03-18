@@ -1,7 +1,7 @@
 Welcome to the Rest_exemplo wiki!
 
 
-Este código tem por objetivo simular requisições para entendimento das requisições do protocolo HTTP
+Este código tem por objetivo simular requisições REST para entendimento do protocolo HTTP
 
 **** Sugestão de Usabilidade ****
 Recomendo o uso do Postman para realizar as requisições através da url:
@@ -24,6 +24,14 @@ Incluir o Json no seguinte formato:
 O campo que contem todos os dados do registro é o "id" que por sua vez é o responsável pela exclusão de dados
 http://localhost:5000/users/"id" - substituir o id pelo id correspondente ao que deve ser excluído 
 ex.:http://localhost:5000/users/3
+
+Com base nas requisições podemos notar  no terminal quais requisições estão sendo feitas 
+
+Algumas dicas referente aos códigos apresentados:
+
+https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Status
+
+
 
 
 
